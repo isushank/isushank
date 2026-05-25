@@ -8,6 +8,14 @@ Currently, I work as an **SDE-2 at Omniful**, where I build Go-based distributed
 
 ---
 
+## 📫 Connect With Me
+
+📄 **Resume:** [View Resume](https://drive.google.com/file/d/1gCcQvPXOuk7yF9LKKBPegUODxBFMazD6/view)  
+🔗 **LinkedIn:** [iamsushank](https://www.linkedin.com/in/iamsushank/)  
+📧 **Email:** [mandal678@gmail.com](mailto:mandal678@gmail.com)
+
+---
+
 ## 🚀 About Me
 
 - Backend-focused engineer with **3 years of experience at Omniful**
@@ -110,14 +118,6 @@ I contribute to developer tools and Go ecosystem projects by improving workflows
 - Observability & Reliability
 - AI-Augmented Development
 - System Design
-
----
-
-## 📫 Connect With Me
-
-- Email: [mandal678@gmail.com](mailto:mandal678@gmail.com)
-- LinkedIn: [iamsushank](https://www.linkedin.com/in/iamsushank/)
-- GitHub: [isushank](https://github.com/isushank)
 
 ---
 
