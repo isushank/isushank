@@ -128,9 +128,5 @@ I contribute to developer tools and Go ecosystem projects by improving workflows
 </p>
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=isushank&theme=tokyonight" alt="Sushank's Repositories by Language" />
-</p>
-
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=isushank&theme=tokyonight" alt="Sushank's GitHub Stats" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isushank&theme=tokyo-night&hide_border=true&area=true&custom_title=Sushank%27s%20Contribution%20Activity" alt="Sushank's GitHub contribution activity graph" />
 </p>
